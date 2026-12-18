@@ -1,7 +1,7 @@
 {
   "distKm": 55148,
-  "velMs": 156,
-  "velKms": 0.16,
+  "velMs": 390,
+  "velKms": 0.39,
   "moonDistKm": 329252,
   "phase": "CLIMBING",
   "source": "NASA JPL HORIZONS (LUNAR FALLBACK)",
@@ -12,9 +12,9 @@
     "z": 0
   },
   "velocity": {
-    "vx": -0.156,
+    "vx": -0.39,
     "vy": 0,
     "vz": 0
   },
-  "timestamp": "2026-12-17T22:59:05.401Z"
+  "timestamp": "2026-12-18T02:05:42.716Z"
 }

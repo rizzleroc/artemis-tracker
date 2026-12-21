@@ -1,7 +1,7 @@
 {
   "distKm": 0,
-  "velMs": 812,
-  "velKms": 0.81,
+  "velMs": 969,
+  "velKms": 0.97,
   "moonDistKm": 384400,
   "phase": "EARTH ORBIT",
   "source": "NASA JPL HORIZONS (LUNAR FALLBACK)",
@@ -12,9 +12,9 @@
     "z": 0
   },
   "velocity": {
-    "vx": -0.812,
+    "vx": -0.969,
     "vy": 0,
-    "vz": 0
+    "vz": -0.02
   },
-  "timestamp": "2026-12-20T23:13:08.830Z"
+  "timestamp": "2026-12-21T02:20:28.743Z"
 }

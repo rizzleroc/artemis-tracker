@@ -1,20 +1,20 @@
 {
-  "distKm": 321147,
-  "velMs": 1065,
-  "velKms": 1.07,
-  "moonDistKm": 63253,
-  "phase": "OUTBOUND COAST",
+  "distKm": 360936,
+  "velMs": 1047,
+  "velKms": 1.05,
+  "moonDistKm": 23464,
+  "phase": "LUNAR APPROACH",
   "source": "NASA JPL HORIZONS (LUNAR FALLBACK)",
   "targetName": "OBJ: MOON (CALIBRATION)",
   "position": {
-    "x": -321100,
+    "x": -360682,
     "y": 0,
-    "z": -5569
+    "z": -13549
   },
   "velocity": {
-    "vx": -0.574,
-    "vy": -0.892,
-    "vz": -0.095
+    "vx": -0.34,
+    "vy": -0.987,
+    "vz": -0.089
   },
-  "timestamp": "2026-12-27T23:14:47.212Z"
+  "timestamp": "2026-12-28T02:56:53.554Z"
 }
